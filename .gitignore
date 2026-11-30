@@ -1,0 +1,8 @@
+# Bu depoya yalnizca gorsel girer. Asagidakiler yanlislikla bile gitmesin.
+*
+!*/
+!*.png
+!*.jpg
+!*.jpeg
+!README.md
+!.gitignore
